@@ -1,0 +1,14 @@
+{
+  "name": "smart-email-assistant",
+  "version": "1.0.0",
+  "description": "Full-stack Smart Email Assistant with AI prioritization, categorization, and search",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install",
+    "backend": "cd backend && ./venv/bin/python run.py",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
